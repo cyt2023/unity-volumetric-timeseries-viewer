@@ -1,5 +1,7 @@
 # DVR_Air_Pollution / VolumeSTCube-Based Unity Project
 
+Chinese documentation: [README.zh-CN.md](README.zh-CN.md)
+
 ## Overview
 
 This repository is a Unity visualization project for exploring time-varying volumetric data.
